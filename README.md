@@ -8,3 +8,5 @@ Open the [live app](https://vishaldluffy.github.io/taskdesk/) or serve this fold
 
 The app keeps task objects in one JavaScript array. After an add, toggle, delete, or clear action, it serializes the array with `JSON.stringify` and saves it under `taskdesk.tasks` in `localStorage`. On startup it reads that key, parses it with `JSON.parse`, and validates the saved records before rendering. Missing or malformed storage starts with an empty list. Valid tasks persist across reloads in the same browser at the same site address.
 
+# taskdesk-
+TaskDesk is a smart task management platform designed to organize tasks, track progress, and streamline daily workflows. It helps individuals and teams stay productive, manage priorities, and complete work efficiently in one place.
